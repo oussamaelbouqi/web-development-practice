@@ -1,0 +1,77 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    overflow: hidden;
+    background-image: linear-gradient(to left, #826bd1, #208fee, #00abf1, #00c2e2, #00d5c9, #00d7c9, #00d8c9, #00dac9, #00cce5, #00bafe, #00a2ff, #5f83fb); }
+form{
+    background-color: rgb(255, 255, 255);
+    width: 20rem;
+    padding: 25px;
+    border-radius: 5px;
+
+}
+
+form label{
+    font-size: 28px;
+    text-align: center;
+    display: block;
+    font-weight: bold;
+}
+form a{
+     text-decoration: none;
+     color:rgb(54, 54, 222);
+     font-size: 14px;
+}
+
+.log {
+    height: 60px;
+    margin-top: 15px;
+    position: relative;
+}
+
+ .log input {
+    height: 100%;
+    width: 100%;  /*العرض  */
+    outline: none; 
+    padding-left: 70px;
+    border-radius: 5px;
+    border: 1px solid lightgrey;
+    font-size: 18px;
+    transition: all 0.3s ease;
+  }
+  .log span{
+        position: absolute;
+        width: 55px;
+        height: 100%;
+        color: #fff;
+        font-size: 22px;
+        background: #16a085;
+        border: 1px solid #16a085;
+        border-radius: 5px 0 0 5px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      
+  }
+  button{
+    display: block;
+    width: 100%;
+    height: 100%;
+
+    padding: 10px 0px;
+    margin: 10px 0px;
+    background: #16a085;
+    border: 1px solid #16a085;
+    border-radius:  5px;
+    color: white;
+    border: none;
+
+}

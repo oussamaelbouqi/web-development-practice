@@ -1,0 +1,62 @@
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+ }
+ body{
+   display: flex;
+   justify-content: left;
+   align-items: normal;}
+
+ .icon-bar {
+    width: 5%; /* Set a specific width */
+    background-color: #555; /* Dark-grey background */
+    overflow: auto; /* Enable scroll if needed */
+    height: 100vh; /* Full-height */
+    
+  }
+
+  .icon-bar a {
+    height: 20vh; /* 20% height */
+    display: block; /* Make the links appear below each other instead of side-by-side */
+    text-align: center; /* Center-align text */
+    padding: 5px; /* Add some padding */
+    transition: all 0.3s ease; /* Add transition for hover effects */
+    color: white; /* White text color */
+    font-size: 36px; /* Increased font-size */
+     
+  }
+  .icon-bar a:hover {
+    background-color: #000; /* Add a hover color */
+ 
+  }
+  .active {
+    background-color: #04AA6D; /* Add an active/current color */
+  }
+
+  .icon-bar1 {
+    width: 100%; /* Full-width */
+    overflow: auto; /* Overflow due to float */
+  }
+  
+  span {
+    float: left; /* Float text to the left */
+     padding:0.5px; /* Some top and bottom padding */     
+  }
+  .a1 {
+    background-color: #ff0000; /* Dark-grey background */
+    float: left; /* Float links side by side */
+    text-align: center; /* Center-align text */
+    width: 20%; /* Equal width (5 icons with 20% width each = 100%) */
+    padding: 12px 0; /* Some top and bottom padding */
+    transition: all 0.3s ease; /* Add transition for hover effects */
+    color: white; /* White text color */
+    font-size: 36px; /* Increased font size */
+  }
+  .a1:hover {
+    background-color: #000; /* Add a hover color */
+  }
+  
+  .active {
+    background-color: #04AA6D; /* Add an active/current color */
+  }

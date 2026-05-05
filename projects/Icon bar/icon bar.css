@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;    
+    align-items:center;
+    height: 100vh;
+    background: linear-gradient(90deg, #f12711, #f5af19);    
+}
+header{
+    width: 60%;
+    height: 60px;
+    backdrop-filter: blur(30px);
+    box-shadow: 0px 0px 10px rgba(227,228,237,0.37);
+    border: 2px solid rgba(255,255,255,0.18);
+    border-radius: 10px;
+    padding: 0 20px;
+}
+header span{
+      width: 20%;
+      color: white;
+      text-align: center; /*   من اجل اين يكونو في المنتصف */
+      float: left; /*  من اجل ان يكونو في الجهة اليسرى */
+      padding: 12px 10px; 
+      transition: 0.5s ease-in;
+      margin-top: 4px;
+}
+.material-icons{
+    cursor: pointer;
+}
+.material-icons:hover{
+     color: #000000;
+     border-radius: 3px;
+     background: rgba(255, 255, 255, 0.2);
+    }
+
+header .active{
+    color: #000000;
+    border-radius: 4px;
+    background: rgba(255, 255, 255, 0.2);
+}
